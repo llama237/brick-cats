@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://ca473xri4c2im"]
+
+[ext_resource type="Texture2D" uid="uid://cp74qp6kke04w" path="res://OIP-973786243.jpg" id="1_awxk8"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5p85m"]
+size = Vector2(119, 40.5)
+
+[node name="Node2D" type="Node2D" unique_id=206846339]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=757790551 groups=["bricks"]]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1241186996]
+position = Vector2(0, 1.25)
+shape = SubResource("RectangleShape2D_5p85m")
+
+[node name="Oip973786243" type="Sprite2D" parent="StaticBody2D" unique_id=1512626916]
+rotation = 6.2831855
+scale = Vector2(0.25738394, 0.12974684)
+texture = ExtResource("1_awxk8")

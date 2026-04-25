@@ -15,6 +15,10 @@ run/main_scene="uid://1d444s374o3r"
 config/features=PackedStringArray("4.6", "Forward Plus")
 config/icon="res://icon.svg"
 
+[display]
+
+window/stretch/mode="viewport"
+
 [global_group]
 
 bricks=""
